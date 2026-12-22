@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>JARVIS</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%2307111f%22 stroke=%22%2366e7ff%22/><circle cx=%2232%22 cy=%2232%22 r=%2210%22 fill=%22%2366e7ff%22/></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="jarvis-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <p class="eyebrow">STARK INDUSTRIES</p>
+            <h1>J.A.R.V.I.S.</h1>
+          </div>
+        </div>
+        <div class="system-status">
+          <span class="status-dot"></span>
+          SYSTEM ONLINE
+        </div>
+      </header>
+
+      <section class="core-panel" aria-label="JARVIS interface">
+        <div class="orb-wrap">
+          <div class="orb-rings" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <button class="core" id="coreButton" type="button" aria-label="Activate voice mode">
+            <span class="core-glow"></span>
+          </button>
+        </div>
+
+        <div class="readout">
+          <p class="mode" id="modeLabel">STANDBY</p>
+          <p class="greeting" id="greeting">Good evening, sir.</p>
+          <p class="subtext" id="subtext">All systems operational.</p>
+        </div>
+      </section>
+
+      <section class="console" aria-label="Conversation">
+        <div class="messages" id="messages" role="log" aria-live="polite">
+          <div class="message jarvis">
+            <span>JARVIS</span>
+            <p>How may I assist you?</p>
+          </div>
+        </div>
+
+        <form class="command-form" id="commandForm">
+          <label class="sr-only" for="commandInput">Enter a command</label>
+          <input
+            id="commandInput"
+            name="command"
+            type="text"
+            autocomplete="off"
+            placeholder="Enter a command..."
+          />
+          <button type="submit" aria-label="Send command">SEND</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
